@@ -1,0 +1,6 @@
+# Python dependencies for Iris Classifier ML Model
+# Install with: pip install -r requirements.txt
+
+scikit-learn>=1.0.0
+numpy>=1.21.0
+
